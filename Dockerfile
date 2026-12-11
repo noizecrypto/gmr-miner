@@ -1,6 +1,6 @@
-# Miner-Image fuer gpu-mining-rental: KRig (Pearl/pearlhash) vorinstalliert, damit gemietete GPUs beim Start
-# nicht erst ~120 MB herunterladen muessen. Enthaelt nur oeffentliche Software - keine Wallet-/Konto-Daten.
-# Version und SHA256 stammen aus dem GitHub-Release (digest) und werden beim Bauen geprueft.
+# Miner image for gpu-mining-rental: KRig (Pearl/pearlhash) preinstalled, so rented GPUs do not have to
+# download ~120 MB at startup. Contains public software only - no wallet or account data.
+# Version and SHA256 come from the GitHub release (digest) and are verified at build time.
 FROM nvidia/cuda:12.8.1-base-ubuntu22.04
 
 ARG KRIG_VERSION=1.8.2

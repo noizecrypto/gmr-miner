@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: KRig-Version aus dem Dockerfile lesen
+      - name: Read KRig version from Dockerfile
         id: v
         run: echo "krig=$(grep -oP '^ARG KRIG_VERSION=\K.*' Dockerfile)" >> "$GITHUB_OUTPUT"
 
